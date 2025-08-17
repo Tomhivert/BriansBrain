@@ -1,0 +1,48 @@
+{
+  "simulation": {
+    "generations": 100,
+    "width": 50,
+    "height": 30,
+    "animationDelay": 100,
+    "infiniteLoop": false
+  },
+  "seed": {
+    "patternFile": null,
+    "useRandomSeed": false,
+    "randomDensity": 0.1
+  },
+  "display": {
+    "showGeneration": true,
+    "symbols": {
+      "off": ".",
+      "on": "O",
+      "dying": "X"
+    }
+  },
+  "output": {
+    "saveGenerations": false,
+    "outputDirectory": "./output",
+    "filenamePrefix": "generation_",
+    "fileFormat": "txt"
+  },
+  "patterns": {
+    "defaultPatterns": [
+      {
+        "name": "glider",
+        "description": "A simple glider pattern",
+        "pattern": [
+          ".O.",
+          "..O",
+          "OOO"
+        ]
+      },
+      {
+        "name": "oscillator",
+        "description": "A simple oscillating pattern",
+        "pattern": [
+          "OOO"
+        ]
+      }
+    ]
+  }
+}
